@@ -1,0 +1,7 @@
+name: authorized-test-endpoint
+mode: openai-compatible
+endpoint: https://llm.example.test/v1/chat/completions
+model: replace-with-your-test-model
+api_key_env: PF_DEMO_API_KEY
+cases: cases.yaml
+timeout_seconds: 30

@@ -1,0 +1,5 @@
+version: 1
+weights:
+  high: 30
+  medium: 12
+  low: 4
